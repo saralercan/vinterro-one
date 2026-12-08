@@ -35,6 +35,6 @@ One Reklam Ajansı. Nine skills: Google Ads, Meta Ads, paid social video (Pinter
 
 This public repository intentionally does not contain a root `CLAUDE.md` or private agent configuration. Keep this repository limited to approved public-safe policy/scaffolding until repository visibility and migration gates are explicitly completed.
 
-For local Claude Code use, follow the public-safe setup note at `docs/agent-setup/claude-code.md`. The shared workflow is maintained in the private control-plane repository at `saralercan/ercan/docs/standards/CODEX_CLAUDE_DUAL_AGENT_WORKFLOW.md`.
+For local Claude Code use, follow the public-safe setup note at `docs/agent-setup/dual-agent-usage.md`. The shared workflow is maintained in the private control-plane repository at `saralercan/ercan/docs/standards/CODEX_CLAUDE_DUAL_AGENT_WORKFLOW.md`.
 
 Codex is the default implementation owner; Claude Code is the independent reviewer of the exact immutable commit SHA. Do not claim either provider executed without direct session evidence. Preserve STANDBY-by-default, operator-command-only behavior, and all existing security, approval and production release gates.
