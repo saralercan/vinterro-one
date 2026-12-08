@@ -29,3 +29,23 @@ One Reklam Ajansı. Nine skills: Google Ads, Meta Ads, paid social video (Pinter
 - No production deployment is connected to this repo during bootstrap.
 - Do not delete source from `saralercan/ercan` until verified rollback and cutover.
 - This repo is currently public as of 2026-10-09: do not add product source or confidential architecture until visibility has been changed to PRIVATE and checked via GitHub metadata.
+
+
+## Codex + Claude collaboration (public-safe setup)
+
+This public repository intentionally does not contain a root `CLAUDE.md` or private agent configuration. Keep this repository limited to approved public-safe policy/scaffolding until repository visibility and migration gates are explicitly completed.
+
+For local Claude Code use, follow the public-safe setup note at `docs/agent-setup/dual-agent-usage.md`. The shared workflow is maintained in the private control-plane repository at `saralercan/ercan/docs/standards/CODEX_CLAUDE_DUAL_AGENT_WORKFLOW.md`.
+
+Codex is the default implementation owner; Claude Code is the independent reviewer of the exact immutable commit SHA. Do not claim either provider executed without direct session evidence. Preserve STANDBY-by-default, operator-command-only behavior, and all existing security, approval and production release gates.
+
+
+## Codex + Claude collaboration (public-safe setup)
+
+This public repository intentionally permits only the files listed in `scripts/check_repository_safety.py`. Do not add a root `CLAUDE.md`, provider-specific configuration, extra documentation paths, product source, credentials, private architecture, or any file not explicitly allowlisted while this repository remains public. Do not weaken or expand the allowlist as a workaround.
+
+For local work, start Claude Code in this repository and explicitly ask it to read this `AGENTS.md` before acting. The canonical dual-agent workflow is maintained in the private control-plane repository at `saralercan/ercan/docs/standards/CODEX_CLAUDE_DUAL_AGENT_WORKFLOW.md`.
+
+Ownership: Codex is the default implementation owner; Claude Code independently reviews the exact immutable commit SHA in a separate read-only session; Codex triages valid findings, fixes them and reruns tests. Never allow concurrent writes to the same branch/files. The human operator retains all release authority.
+
+Preserve STANDBY-by-default, operator-command-only behavior and existing project security gates. Never claim a provider call, model session, runtime task, database mutation, or deployment occurred without direct evidence. This guidance does not authorize provider execution, queue consumption, database changes, deployments, external messages, spending, or other production actions.
