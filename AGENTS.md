@@ -29,3 +29,12 @@ One Reklam Ajansı. Nine skills: Google Ads, Meta Ads, paid social video (Pinter
 - No production deployment is connected to this repo during bootstrap.
 - Do not delete source from `saralercan/ercan` until verified rollback and cutover.
 - This repo is currently public as of 2026-10-09: do not add product source or confidential architecture until visibility has been changed to PRIVATE and checked via GitHub metadata.
+
+
+## Codex + Claude collaboration (public-safe setup)
+
+This public repository intentionally does not contain a root `CLAUDE.md` or private agent configuration. Keep this repository limited to approved public-safe policy/scaffolding until repository visibility and migration gates are explicitly completed.
+
+For local Claude Code use, follow the public-safe setup note at `docs/agent-setup/claude-code.md`. The shared workflow is maintained in the private control-plane repository at `saralercan/ercan/docs/standards/CODEX_CLAUDE_DUAL_AGENT_WORKFLOW.md`.
+
+Codex is the default implementation owner; Claude Code is the independent reviewer of the exact immutable commit SHA. Do not claim either provider executed without direct session evidence. Preserve STANDBY-by-default, operator-command-only behavior, and all existing security, approval and production release gates.
